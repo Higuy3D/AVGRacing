@@ -1,0 +1,10 @@
+
+{
+  "name": "upland-ingest-bot",
+  "type": "module",
+  "main": "ingest_bot.js",
+  "scripts": {
+    "start": "node ingest_bot.js",
+    "dev": "node --watch ingest_bot.js"
+  }
+}

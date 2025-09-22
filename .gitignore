@@ -1,0 +1,10 @@
+# env & local
+.env
+.env.*
+node_modules/
+data/
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
